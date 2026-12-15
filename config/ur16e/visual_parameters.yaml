@@ -6,7 +6,7 @@ mesh_files:
     visual:
       mesh:
         package: ur_description
-        path: meshes/ur10e/visual/base.dae
+        path: meshes/ur10e/visual/base.glb
     collision:
       mesh:
         package: ur_description
@@ -23,7 +23,7 @@ mesh_files:
     visual:
       mesh:
         package: ur_description
-        path: meshes/ur10e/visual/shoulder.dae
+        path: meshes/ur10e/visual/shoulder.glb
     collision:
       mesh:
         package: ur_description
@@ -40,7 +40,7 @@ mesh_files:
     visual:
       mesh:
         package: ur_description
-        path: meshes/ur16e/visual/upperarm.dae
+        path: meshes/ur16e/visual/upperarm.glb
     collision:
       mesh:
         package: ur_description
@@ -58,7 +58,7 @@ mesh_files:
     visual:
       mesh:
         package: ur_description
-        path: meshes/ur16e/visual/forearm.dae
+        path: meshes/ur16e/visual/forearm.glb
     collision:
       mesh:
         package: ur_description
@@ -75,7 +75,7 @@ mesh_files:
     visual:
       mesh:
         package: ur_description
-        path: meshes/ur10e/visual/wrist1.dae
+        path: meshes/ur10e/visual/wrist1.glb
     collision:
       mesh:
         package: ur_description
@@ -92,7 +92,7 @@ mesh_files:
     visual:
       mesh:
         package: ur_description
-        path: meshes/ur10e/visual/wrist2.dae
+        path: meshes/ur10e/visual/wrist2.glb
     collision:
       mesh:
         package: ur_description
@@ -109,7 +109,7 @@ mesh_files:
     visual:
       mesh:
         package: ur_description
-        path: meshes/ur10e/visual/wrist3.dae
+        path: meshes/ur10e/visual/wrist3.glb
     collision:
       mesh:
         package: ur_description

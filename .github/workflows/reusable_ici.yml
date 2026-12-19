@@ -46,4 +46,5 @@ jobs:
           UPSTREAM_WORKSPACE: ${{ inputs.upstream_workspace }}
           ROS_DISTRO: ${{ inputs.ros_distro }}
           ROS_REPO: ${{ inputs.ros_repo }}
-          OS_CODE_NAME: ${{ inputs.ros_distro == 'rolling' && 'resolute' || '' }}
+          # Rolling main still publishes ros-environment on Noble. Testing has moved to Resolute.
+          OS_CODE_NAME: ${{ inputs.ros_distro == 'rolling' && (inputs.ros_repo == 'main' && 'noble' || 'resolute') || '' }}
